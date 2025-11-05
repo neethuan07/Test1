@@ -1,0 +1,77 @@
+{
+  "id": "53d8084d-d71d-473c-a344-532ad5314781",
+  "version": "2.0",
+  "name": "FB test 2",
+  "url": "www.facebook.com",
+  "tests": [{
+    "id": "e7c6e507-c6e2-4bb4-8ca0-d8eee8b13794",
+    "name": "fb test 2",
+    "commands": [{
+      "id": "19cbd5b0-bac7-4ec6-8b60-78c759f7ce3e",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "488fd64f-96ae-45de-ae06-2fdc42f81f15",
+      "comment": "",
+      "command": "waitForElementPresent",
+      "target": "id=email",
+      "targets": [],
+      "value": "30000"
+    }, {
+      "id": "51bb7917-e19a-40c9-8088-a8a249ccb3db",
+      "comment": "",
+      "command": "click",
+      "target": "id=email",
+      "targets": [
+        ["id=email", "id"],
+        ["name=email", "name"],
+        ["css=#email", "css:finder"],
+        ["xpath=//input[@id='email']", "xpath:attributes"],
+        ["xpath=//form[@id='u_0_2_EZ']/div/div/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3dfece3c-bb1c-4c61-a587-ba31fd1dbfa0",
+      "comment": "",
+      "command": "type",
+      "target": "id=email",
+      "targets": [],
+      "value": "ergergrth4"
+    }, {
+      "id": "aa178db5-7d5d-43b1-8753-752f9ea7e4e5",
+      "comment": "",
+      "command": "click",
+      "target": "name=pass",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bca92581-4294-41e0-97fa-c90b637fc2f2",
+      "comment": "",
+      "command": "type",
+      "target": "name=pass",
+      "targets": [],
+      "value": "ergrehtrjtykukyuktjr"
+    }, {
+      "id": "5818c1cb-6f99-4bcd-ba34-3bde8f8d38bd",
+      "comment": "",
+      "command": "click",
+      "target": "name=login",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "85b7f8a2-2f66-415a-a563-c267b23b4db1",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["e7c6e507-c6e2-4bb4-8ca0-d8eee8b13794"]
+  }],
+  "urls": [],
+  "plugins": []
+}

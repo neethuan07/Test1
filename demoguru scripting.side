@@ -1,0 +1,49 @@
+{
+  "id": "019e4fde-e1b2-4eb2-9fea-179c9bdd7d35",
+  "version": "2.0",
+  "name": "demoguru",
+  "url": "https://demo.guru99.com/",
+  "tests": [{
+    "id": "6730e447-286e-45eb-a048-0c3bc77014c2",
+    "name": "Untitled",
+    "commands": [{
+      "id": "6b58b885-86d7-4f0e-85d3-3e4ad53fed6d",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5988990b-291e-4849-8107-07cda4d35429",
+      "comment": "",
+      "command": "click",
+      "target": "name=emailid",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e627019f-956b-4d60-9fd7-68f7d9acaeae",
+      "comment": "",
+      "command": "type",
+      "target": "name=emailid",
+      "targets": [],
+      "value": "Your emailid"
+    }, {
+      "id": "4e3d6c7c-dd0e-43a1-a827-729229be6588",
+      "comment": "",
+      "command": "click",
+      "target": "name=btnLogin",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "4f8e1354-c3cd-42da-af40-da66af5ac410",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["6730e447-286e-45eb-a048-0c3bc77014c2"]
+  }],
+  "urls": ["https://demo.guru99.com/"],
+  "plugins": []
+}

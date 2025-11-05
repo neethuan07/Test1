@@ -1,0 +1,63 @@
+{
+  "id": "0e74da40-07dc-47cb-b16b-7c007ad957d3",
+  "version": "2.0",
+  "name": "demoguru newtours",
+  "url": "https://demo.guru99.com/test/newtours/",
+  "tests": [{
+    "id": "608bc443-5e6a-4e33-97a1-44f68d8ab23c",
+    "name": "Untitled",
+    "commands": [{
+      "id": "8dbf71b6-307e-4baf-8ce3-75e7875364f1",
+      "comment": "",
+      "command": "open",
+      "target": "https://demo.guru99.com/test/newtours/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e815269a-453f-45a8-8b3f-1334879ad170",
+      "comment": "",
+      "command": "click",
+      "target": "name=userName",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "dce486fc-dc0d-49ff-9e28-b7427ef4476a",
+      "comment": "",
+      "command": "type",
+      "target": "name=userName",
+      "targets": [],
+      "value": "Neethu"
+    }, {
+      "id": "457b73d6-dba3-4c61-b88b-295b1ef10aa1",
+      "comment": "",
+      "command": "click",
+      "target": "name=password",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5df205da-4961-4396-8f76-d47a2f40a580",
+      "comment": "",
+      "command": "type",
+      "target": "name=password",
+      "targets": [],
+      "value": "My password"
+    }, {
+      "id": "0813806c-e689-4bcd-9b99-ba59617d087c",
+      "comment": "",
+      "command": "click",
+      "target": "name=submit",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "de828936-35a3-4032-a69a-3441fdc65c47",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["608bc443-5e6a-4e33-97a1-44f68d8ab23c"]
+  }],
+  "urls": ["https://demo.guru99.com/test/newtours/"],
+  "plugins": []
+}

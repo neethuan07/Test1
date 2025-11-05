@@ -1,0 +1,106 @@
+{
+  "id": "a3e2e81a-5536-44fb-ad90-f3fafe8169c8",
+  "version": "2.0",
+  "name": "Neethu",
+  "url": "https://www.facebook.com",
+  "tests": [{
+    "id": "af1efe62-ceec-4737-a3f2-39d50283208d",
+    "name": "FB test 1",
+    "commands": [{
+      "id": "8192f3a0-e2c7-4d4c-a3c7-c8688c37c416",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ae500bad-afcd-4664-8343-6a99d01789a0",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1116x756",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "dee29c1d-6bc4-474e-bffa-963248ca27dd",
+      "comment": "",
+      "command": "click",
+      "target": "id=email",
+      "targets": [
+        ["id=email", "id"],
+        ["name=email", "name"],
+        ["css=#email", "css:finder"],
+        ["xpath=//input[@id='email']", "xpath:attributes"],
+        ["xpath=//form[@id='u_0_2_WR']/div/div/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "02ee699f-4839-4d95-b048-099ec5bfc1b2",
+      "comment": "",
+      "command": "type",
+      "target": "id=email",
+      "targets": [
+        ["id=email", "id"],
+        ["name=email", "name"],
+        ["css=#email", "css:finder"],
+        ["xpath=//input[@id='email']", "xpath:attributes"],
+        ["xpath=//form[@id='u_0_2_WR']/div/div/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "werfewr"
+    }, {
+      "id": "d0369396-c9c7-4b5a-80c8-5f731d99e433",
+      "comment": "",
+      "command": "click",
+      "target": "id=pass",
+      "targets": [
+        ["id=pass", "id"],
+        ["name=pass", "name"],
+        ["css=#pass", "css:finder"],
+        ["xpath=//input[@id='pass']", "xpath:attributes"],
+        ["xpath=//div[@id='passContainer']/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9ecd2a66-a1f1-4d2d-a23b-501315263c8f",
+      "comment": "",
+      "command": "type",
+      "target": "id=pass",
+      "targets": [
+        ["id=pass", "id"],
+        ["name=pass", "name"],
+        ["css=#pass", "css:finder"],
+        ["xpath=//input[@id='pass']", "xpath:attributes"],
+        ["xpath=//div[@id='passContainer']/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/input", "xpath:position"]
+      ],
+      "value": "werwerw"
+    }, {
+      "id": "dc743ef3-be54-46a0-9a46-ecde79baf641",
+      "comment": "",
+      "command": "click",
+      "target": "id=u_0_5_FW",
+      "targets": [
+        ["id=u_0_5_FW", "id"],
+        ["name=login", "name"],
+        ["css=#u_0_5_FW", "css:finder"],
+        ["xpath=//button[@id='u_0_5_FW']", "xpath:attributes"],
+        ["xpath=//form[@id='u_0_2_WR']/div[2]/button", "xpath:idRelative"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Log in')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "2c1d8798-90fa-47a5-98ee-5ffcba1af6fc",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["af1efe62-ceec-4737-a3f2-39d50283208d"]
+  }],
+  "urls": ["https://www.facebook.com/"],
+  "plugins": []
+}

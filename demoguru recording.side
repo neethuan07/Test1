@@ -1,0 +1,71 @@
+{
+  "id": "0d9e8fb8-2f6d-44df-b783-e9efc408d552",
+  "version": "2.0",
+  "name": "demoguru recording",
+  "url": "https://demo.guru99.com",
+  "tests": [{
+    "id": "ec5e9a47-6102-46e2-bfb7-29b4037fa004",
+    "name": "demoguru rec",
+    "commands": [{
+      "id": "c469f380-586e-4414-870c-26557b1a7114",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "14055811-2e38-4a77-83e2-f4dc2ed59506",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1536x824",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e8e7076b-2c0a-401d-8057-44756d39f0f1",
+      "comment": "",
+      "command": "click",
+      "target": "name=emailid",
+      "targets": [
+        ["name=emailid", "name"],
+        ["css=tr:nth-child(5) input", "css:finder"],
+        ["xpath=//input[@name='emailid']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e8d93512-eaa3-4cd0-8530-4df06c9cf8e0",
+      "comment": "",
+      "command": "type",
+      "target": "name=emailid",
+      "targets": [
+        ["name=emailid", "name"],
+        ["css=tr:nth-child(5) input", "css:finder"],
+        ["xpath=//input[@name='emailid']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "youtgyd"
+    }, {
+      "id": "4be019c3-d2b1-4a73-972e-103b4ef0dc11",
+      "comment": "",
+      "command": "click",
+      "target": "name=btnLogin",
+      "targets": [
+        ["name=btnLogin", "name"],
+        ["css=tr:nth-child(6) input", "css:finder"],
+        ["xpath=//input[@name='btnLogin']", "xpath:attributes"],
+        ["xpath=//tr[6]/td[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "001b5ae1-c164-4c6e-95c2-6a7af4e2a266",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["ec5e9a47-6102-46e2-bfb7-29b4037fa004"]
+  }],
+  "urls": ["https://demo.guru99.com/"],
+  "plugins": []
+}

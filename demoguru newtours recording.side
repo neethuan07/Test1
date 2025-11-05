@@ -1,0 +1,105 @@
+{
+  "id": "2cfd12a6-71fe-4dee-a6f3-a28aa84a3ce7",
+  "version": "2.0",
+  "name": "demoguru newtours recording",
+  "url": "https://demo.guru99.com",
+  "tests": [{
+    "id": "59f40281-4779-43b3-be26-25fddfa536fb",
+    "name": "demoguru new tours record",
+    "commands": [{
+      "id": "12c11e0e-21ad-434a-9cf3-85df076f4114",
+      "comment": "",
+      "command": "open",
+      "target": "/test/newtours/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a23c8186-e216-4a20-aaef-e54e1ed00265",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1536x824",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6e9a1ee6-f0b8-4657-a80c-5cd561c67676",
+      "comment": "",
+      "command": "click",
+      "target": "name=userName",
+      "targets": [
+        ["name=userName", "name"],
+        ["css=tr:nth-child(2) > td > input", "css:finder"],
+        ["xpath=//input[@name='userName']", "xpath:attributes"],
+        ["xpath=//td[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "acbf7b77-404c-49db-8a8d-44cdedf1665a",
+      "comment": "",
+      "command": "type",
+      "target": "name=userName",
+      "targets": [
+        ["name=userName", "name"],
+        ["css=tr:nth-child(2) > td > input", "css:finder"],
+        ["xpath=//input[@name='userName']", "xpath:attributes"],
+        ["xpath=//td[2]/input", "xpath:position"]
+      ],
+      "value": "wqdqwer"
+    }, {
+      "id": "a452d8ed-da4b-43ee-a87f-953c9659ae2b",
+      "comment": "",
+      "command": "click",
+      "target": "css=tr:nth-child(4) > td > table > tbody > tr:nth-child(3) > td:nth-child(2)",
+      "targets": [
+        ["css=tr:nth-child(4) > td > table > tbody > tr:nth-child(3) > td:nth-child(2)", "css:finder"],
+        ["xpath=//tr[4]/td/table/tbody/tr[3]/td[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "447f2ef1-eadd-424f-8124-40fbdbd9ddc0",
+      "comment": "",
+      "command": "click",
+      "target": "name=password",
+      "targets": [
+        ["name=password", "name"],
+        ["css=tr:nth-child(3) input", "css:finder"],
+        ["xpath=//input[@name='password']", "xpath:attributes"],
+        ["xpath=//tr[3]/td[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a21aeb77-d11f-44f2-888b-bd2e3151fde9",
+      "comment": "",
+      "command": "type",
+      "target": "name=password",
+      "targets": [
+        ["name=password", "name"],
+        ["css=tr:nth-child(3) input", "css:finder"],
+        ["xpath=//input[@name='password']", "xpath:attributes"],
+        ["xpath=//tr[3]/td[2]/input", "xpath:position"]
+      ],
+      "value": "werwer"
+    }, {
+      "id": "073214d6-8757-458e-a98c-ed07beaa6238",
+      "comment": "",
+      "command": "click",
+      "target": "name=submit",
+      "targets": [
+        ["name=submit", "name"],
+        ["css=div > input", "css:finder"],
+        ["xpath=//input[@name='submit']", "xpath:attributes"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "21635fe9-253c-4d2c-a1f3-27319af61eb3",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["59f40281-4779-43b3-be26-25fddfa536fb"]
+  }],
+  "urls": ["https://demo.guru99.com/"],
+  "plugins": []
+}
